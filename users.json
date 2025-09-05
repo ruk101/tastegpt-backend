@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1756733986414",
+    "name": "Ruki",
+    "email": "ruki@example.com",
+    "password": "$2b$10$c2tsel2a5mv1s387a6ce1./lQMMB5KgNisZ/PaSNOXagl.W5MWwkG",
+    "createdAt": "2025-09-01T13:39:46.414Z"
+  },
+  {
+    "id": "1756734142833",
+    "name": "Ruki",
+    "email": "ruki@exe.com",
+    "password": "$2b$10$qsRAWl2FN8XiRtfJX4LKBO/X2flcqPF8uaNEmv9QZCDBg67PB1c6C",
+    "createdAt": "2025-09-01T13:42:22.833Z"
+  },
+  {
+    "id": "1756735034597",
+    "name": "xasdasd",
+    "email": "dsggsd@dfdf",
+    "password": "$2b$10$YvXBhiW7S4C95FXe8poSsejmGpwAglvi.NtNOCa5FdFePnfKJMz4K",
+    "createdAt": "2025-09-01T13:57:14.597Z"
+  }
+]

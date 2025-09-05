@@ -1,0 +1,20 @@
+node_modules
+dist
+build
+coverage
+logs
+*.log
+.env
+.env.local
+.env.*.local
+uploads/
+tmp/
+.DS_Store
+# large datasets (keep these OUT of git)
+recipes.json
+RAW_recipes.csv
+recipes.zip
+*.csv
+*.zip
+*.sqlite
+*.db
